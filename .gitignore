@@ -1,0 +1,15 @@
+# Ignore the virtual environment folder
+venv/
+.venv/
+env/
+
+# Ignore local data files
+*.csv
+*.db
+*.json
+
+# Ignore system and IDE files
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.vscode/
